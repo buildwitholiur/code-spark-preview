@@ -1,0 +1,254 @@
+@media (max-width: 1399.98px) {
+}
+
+@media (max-width: 1199.98px) {
+  .container {
+    padding: 0 50px;
+  }
+
+  .navbar__toggler {
+    display: block;
+  }
+
+  .header {
+    top: 0;
+    padding: 30px 0;
+  }
+
+  .header--active.header {
+    position: fixed;
+    background: #fff;
+    top: 0;
+    height: 100vh;
+  }
+
+  .nav__right {
+    gap: 40px;
+    display: none;
+  }
+
+  .header--active .nav__right {
+    display: flex;
+  }
+
+  .hero-object-top {
+    margin-left: 0px;
+  }
+
+  .nav,
+  .nav__right,
+  .nav__list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav__right {
+    margin-top: 40px;
+  }
+
+  .hero__top {
+    margin-left: 0;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .hero__bottom {
+    flex-direction: column-reverse;
+    gap: 80px;
+    padding: 0 50px;
+  }
+
+  .hero__card-list-area {
+    max-width: 630px;
+    margin-left: auto;
+    margin-right: auto;
+    flex: none;
+  }
+
+  .hero__image {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .companies-trust__logos {
+    justify-content: center;
+    flex-wrap: wrap;
+    row-gap: 30px;
+    column-gap: 80px;
+  }
+
+  .service__card-icon {
+    width: 70px;
+    height: 70px;
+  }
+
+  .service__card-icon img {
+    width: 30px;
+  }
+
+  .service__card-list {
+    gap: 25px;
+  }
+
+  .service__card {
+    padding: 30px 28px;
+    padding-bottom: 21px;
+  }
+
+  .service__card h4 {
+    font-size: 22px;
+  }
+
+  .hero-object-left {
+    top: 1383px;
+  }
+
+  .hero__card-list-area {
+    margin-top: 40px;
+  }
+
+  .hero__slider-btns {
+    margin-left: 225px;
+  }
+
+  .hero-area {
+    padding-bottom: 40px;
+  }
+
+  .companies-trust-area {
+    padding-bottom: 80px;
+  }
+
+  .service__card-list {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .hero__top h1 {
+    font-size: 62px;
+    line-height: 80px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .container {
+    padding: 0 25px;
+  }
+
+  .hero-area {
+    overflow: hidden;
+    padding-top: 100px;
+  }
+
+  .nav__logo {
+    font-size: 16px;
+    gap: 8px;
+  }
+
+  .hero__bottom {
+    gap: 80px;
+    padding: 0 25px;
+  }
+
+  .hero-object-top {
+    width: 100px;
+    margin-left: 50px;
+  }
+
+  .hero-object-right {
+    height: 162px;
+  }
+
+  .hero__top h1 {
+    font-size: 40px;
+    line-height: 52px;
+  }
+
+  .hero__top-content h2 {
+    font-size: 38px;
+  }
+
+  .hero__top-btns {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .hero__card-list {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .hero__card-list-gradient {
+    height: 630px;
+  }
+
+  .hero__card-list-area {
+    margin-top: 0;
+  }
+
+  .hero-object-left {
+    position: absolute;
+    top: 1730px;
+    height: 132px;
+  }
+
+  .hero__image-chart {
+    top: 0;
+    right: 0;
+    width: 100px;
+  }
+
+  .hero__image-chat {
+    bottom: 80px;
+    right: 0;
+  }
+
+  .hero__image-thunder {
+    top: 43px;
+    left: 29px;
+  }
+
+  .hero__slider-btns {
+    bottom: 30px;
+    margin-left: 0;
+  }
+
+  .companies-trust-area {
+    padding-top: 20px;
+  }
+
+  .companies-trust__logos {
+    row-gap: 20px;
+    column-gap: 50px;
+    margin-top: 40px;
+  }
+
+  .companies-trust__logo {
+    height: 22px;
+  }
+
+  .companies-trust h2 {
+    line-height: 1.4;
+  }
+
+  .section-heading h2 {
+    font-size: 32px;
+  }
+
+  .section-heading h3 {
+    font-size: 16px;
+  }
+
+  .section-heading p {
+    font-size: 18px;
+  }
+
+  .service__card-list {
+    margin-top: 40px;
+  }
+
+  .service-area {
+    padding-top: 20px;
+    padding-bottom: 80px;
+  }
+}
